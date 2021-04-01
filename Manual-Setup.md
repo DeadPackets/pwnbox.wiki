@@ -1,5 +1,3 @@
-## Manual Setup
-
 ### 1. Pull the Image
 
 Use the command below to pull the container from Docker Hub (replace with `TAG_NAME` with what version you want, as explained above):
